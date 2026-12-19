@@ -140,13 +140,6 @@ export default function Contact() {
                 </div>
               </div>
             </div>
-
-            <div className="mt-12 pt-8 border-t border-white/5 flex gap-4">
-              <div className="w-2 h-2 rounded-full bg-brand-emerald animate-pulse" />
-              <span className="text-[10px] uppercase tracking-[0.2em] text-brand-silver font-bold">
-                Encrypted Connection Active
-              </span>
-            </div>
           </div>
 
           {/* Contact Form */}
