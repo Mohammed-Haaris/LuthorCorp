@@ -121,16 +121,8 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-brand-silver text-[10px] uppercase tracking-[0.2em]">
-            &copy; 2026 LuthorCorp. All Rights Reserved. | SECURED CONNECTION
+            &copy; 2026 LuthorCorp. All Rights Reserved.
           </p>
-          <div className="flex gap-6 text-brand-silver text-[10px] uppercase tracking-[0.2em]">
-            <a href="#" className="hover:text-white transition-colors">
-              Privacy
-            </a>
-            <a href="#" className="hover:text-white transition-colors">
-              Terms
-            </a>
-          </div>
         </div>
       </div>
     </footer>
