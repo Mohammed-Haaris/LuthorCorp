@@ -231,7 +231,7 @@ export default function Contact() {
                 type="submit"
                 className="flex items-center justify-center gap-3 w-full bg-brand-navy text-white font-bold py-5 rounded-xl transition-all hover:bg-brand-navy/90 active:scale-[0.98] shadow-2xl shadow-brand-navy/10"
               >
-                DISPATCH REQUEST
+                REQUEST YOUR IDEA
                 <Send size={18} />
               </button>
             </form>
